@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CaneVision AI | AgriTech Pathology Detection</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i> CaneVision AI
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Overview</a></li>
+                <li><a href="#features">AI Tools</a></li>
+                <li><a href="#beta-access">Beta Access</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <h1>Revolutionizing Sugarcane Pathology</h1>
+                <p>CaneVision AI utilizes advanced machine learning to detect Mosaic disease and other agricultural threats with unprecedented accuracy. Secure your crop yields today.</p>
+                <a href="#beta-access" class="btn primary-btn">Request Beta Access</a>
+            </div>
+            <div class="hero-visual">
+                <div class="scanner-box">
+                    <div class="scanner-line"></div>
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+                <div class="tech-stats">
+                    <div class="stat"><i class="fa-solid fa-crosshairs"></i> 99.4% Accuracy</div>
+                    <div class="stat"><i class="fa-solid fa-bolt"></i> Real-time Analysis</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="section-header">
+                <h2>Advanced Analysis Tools</h2>
+                <p>Empowering agronomists with next-generation artificial intelligence.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-microscope"></i></div>
+                    <h3>Pathology Detection</h3>
+                    <p>Instantly identify Mosaic disease, rust, and smut through deep neural networks trained on millions of samples.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-satellite-dish"></i></div>
+                    <h3>Drone Integration</h3>
+                    <p>Seamlessly connect with agricultural drones to map out infected crop areas across hundreds of acres.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3>Yield Forecasting</h3>
+                    <p>Leverage predictive models combining weather data and crop health to estimate seasonal yields accurately.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="beta-access" class="signup">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Developer Sign Up</h2>
+                    <p>Join the waitlist for exclusive beta access to the CaneVision API.</p>
+                </div>
+                
+                <div id="success-message" class="hidden">
+                    <i class="fa-solid fa-check-double"></i> Access Requested! Welcome to the future of AgriTech.
+                </div>
+
+                <form id="signup-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="name" name="name" placeholder="Dr. Jane Doe">
+                        </div>
+                        <span class="error-text" id="name-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Work Email</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" id="email" name="email" placeholder="jane@agritech.com">
+                        </div>
+                        <span class="error-text" id="email-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567">
+                        </div>
+                        <span class="error-text" id="phone-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Account Password</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <input type="password" id="password" name="password" placeholder="••••••••">
+                        </div>
+                        <div class="password-strength">
+                            <div class="strength-bar"></div>
+                        </div>
+                        <span class="error-text" id="password-error"></span>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submit-btn">Request Access</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fa-solid fa-leaf"></i> CaneVision AI
+            </div>
+            <p>&copy; 2026 CaneVision AgriTech. All rights reserved.</p>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
